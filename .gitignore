@@ -1,0 +1,9 @@
+.vs/
+*.suo
+*.user
+*.cache
+*.log
+bin/
+obj/
+*.dbmdl
+*.vsidx
